@@ -11,6 +11,18 @@
     .chrome-bootstrap header h1 img {
       margin-right: 0.5rem;
     }
+
+    @media (max-width: 920px) {
+      .chrome-bootstrap .frame .view {
+        margin-inline-start: 1rem;
+      }
+
+      .chrome-bootstrap .frame .view,
+      .chrome-bootstrap .frame .content,
+      .chrome-bootstrap header {
+        max-width: calc(100vw - 2rem);
+      }
+    }
   </style>
 </head>
 <body class="chrome-bootstrap show-title show-about open-in-tab show-sidebar show-tab-title show-tab-desc">
@@ -19,6 +31,15 @@
     <div id="general" class="selected">
       <header><h1><img src="images/logo32.png"/>PCO MusicStand MIDI control</h1></header>
       <div class="content">
+        <p>
+          For each action, choose a MIDI device or <strong>All</strong>.
+          Click <strong>Record</strong>, then press the key, button or pedal
+          you want to use. Choose <strong>None</strong> to clear an action.
+        </p>
+        <p>
+          Changes are saved automatically. <strong>Reload any open MusicStand tabs</strong>
+          to use the new settings.
+        </p>
         <div id="midi-actions"></div>
       </div>
     </div>
